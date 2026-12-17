@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F2F3F6;
+    color: #111238;
+}
+
+.container {
+    max-width: 1145px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header {
+    padding-top: 44px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 49px;
+}
+
+.logo img {
+    display: block;
+    height: 30px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    font-size: 16px;
+    color: #111238;
+}
+
+.menu a.active {
+    color: #1A75E8;
+}
+
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.btn-login {
+    font-size: 16px;
+    color: #111238;
+}
+
+.btn-register {
+    font-size: 16px;
+    color: #FFFFFF;
+    background-color: #1A75E8;
+    padding: 15px 30px;
+    border-radius: 5px;
+}
+
+.hero {
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 460px;
+}
+
+.hero-content h1 {
+    font-size: 44px;
+    font-weight: 900;
+    line-height: 100%;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 18px;
+    line-height: 140%;
+    color: #111238;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 447px;
+    height: 70px;
+    background: #FFFFFF;
+    border: 1px solid rgba(209, 209, 209, 0.1);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 25px rgba(15, 17, 56, 0.1);
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    font-size: 16px;
+    color: #111238;
+}
+
+.search-box input::placeholder {
+    color: #B2B2B2;
+}
+
+.search-box button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 49px;
+    background-color: #1A75E8;
+    color: #FFFFFF;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.tags {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #B2B2B2;
+}
+
+.tags a {
+    color: #B2B2B2;
+    border: 1px solid #B2B2B2;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+.burger {
+    border: none;
+    cursor: pointer;
+}
+
+.categories {
+    padding-top: 70px;
+    padding-bottom: 80px;
+}
+
+.categories h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.categories-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.category-card {
+    width: 166px;
+    height: 128px;
+    background-color: #F2F3F6;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #111238;
+    font-size: 16px;
+}
+
+.category-card img {
+    width: 24px;
+    height: 24px;
+}
+
+.category-card:hover,
+.category-card.active {
+    background-color: #1A75E8;
+    color: #FFFFFF;
+}
+
+.category-card:hover img,
+.category-card.active img {
+    filter: brightness(0) invert(1);
+}
+
+@media (max-width: 900px) {
+    .header {
+        padding-top: 29px;
+    }
+
+    .navbar {
+        padding-bottom: 44px;
+    }
+
+    .logo img {
+        width: 90px;
+        height: auto;
+    }
+
+    .menu,
+    .auth-buttons {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+}
+
+
+
+.sub {
+    background-color: #f4f5f7;
+}
+
+.sub_container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 90px 0;
+}
+
+.sub_container--title {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 900;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-align: center;
+    margin-bottom: 16px; 
+}
+
+.sub_container--text {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0;
+    text-align: center;
+    color: #111238;
+}
+.sub_container--email {
+    max-width: 447px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    border: 1px solid #e1e1e1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sub_container--email--input {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #b2b2b2;
+    border: none;
+    outline: none;
+    margin-left: 15px;
+    width: 100%;
+}
+
+.sub_container--email--btn {
+    background-color: #1a75e8;
+    color: #ffffff;
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+    .sub_container--title {
+        font-size: 24px;
+    }
+
+    .sub_container--text {
+        margin-bottom: 30px;
+    }
+
+    .sub_container--email--btn span {
+        display: none;
+    }
+}
+.footer {
+    width: 100%;
+    max-width: 1145px;
+    margin: 0 auto;
+    padding-right: 15px;
+    padding-top: 70px;
+    padding-bottom: 64px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 15px;
+}
+.footer_logo {
+    margin-top: 41px;
+    width: 100%;
+    max-width: 194px;
+}
+
+.footer_logo--text {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: 0;
+    color: #969696; 
+    margin-top: 19px;
+}
+.footer_info--title {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #111238;
+    margin-bottom: 15px;
+}
+
+.footer_info p {
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0;
+    color: #111238;
+    margin-bottom: 10px;
+}
+
